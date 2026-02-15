@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ucapan Valentine untuk [Nama Pacarmu]</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(to bottom, #ff69b4, #ffb6c1);
+            color: white;
+            text-align: center;
+            padding: 50px;
+            margin: 0;
+        }
+        h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+        p {
+            font-size: 1.5em;
+            line-height: 1.6;
+        }
+        .heart {
+            font-size: 5em;
+            color: red;
+            animation: pulse 1s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+        button {
+            background: #ff1493;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 1.2em;
+            cursor: pointer;
+            margin-top: 20px;
+            border-radius: 5px;
+        }
+        button:hover {
+            background: #ff69b4;
+        }
+    </style>
+</head>
+<body>
+    <div class="heart">❤️</div>
+    <h1>Happy Valentine's Day, [Nama Pacarmu]!</h1>
+    <p>
+        [Tulis pesan romantismu di sini. Contoh: Aku sayang banget sama kamu. Kamu adalah cahaya hidupku, dan aku nggak bisa bayangin hari tanpa senyummu. Terima kasih sudah jadi pacarku yang paling hebat. I love you! 💕]
+    </p>
+    <button onclick="showSurprise()">Klik untuk Surprise!</button>
+    <div id="surprise" style="display: none; margin-top: 20px;">
+        <p>Surprise! Ini hadiah virtual dariku: [Tambahkan gambar atau link, misalnya <img src="foto-kita.jpg" alt="Foto kita" width="300"> atau link ke lagu favorit].</p>
+    </div>
+
+    <script>
+        function showSurprise() {
+            document.getElementById('surprise').style.display = 'block';
+        }
+    </script>
+</body>
+</html>
